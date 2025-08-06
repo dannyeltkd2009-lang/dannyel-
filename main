@@ -1,0 +1,10 @@
+NOME = INPUT (DIGITE SEU NOME:) 
+IDADE =int(INPUT("digite sua IDADE: "))  
+
+FRASEDOSEUDIA = INPUT("digite uma frase do seu dia:")
+A =int(input("digite um numero: ")) 
+B =INT(INPU("dIGITE OUTRO NUMERO: "))
+SOMA = A + B  
+
+PRINT(NOME, IDADE, FRASEDOSEUDIA,) 
+PRINT(A, B, SOMA) 
